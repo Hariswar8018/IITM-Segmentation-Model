@@ -1,7 +1,7 @@
 # 🔍 Industrial Surface Defect Detection & Segmentation
 
 **IIT Madras | Deep Learning & Generative AI Project**  
-**Author:** Ayusman Samasi (`22f3001XXX@ds.study.iitm.ac.in`)
+**Author:** Ayusman Samasi (`22f3001994@ds.study.iitm.ac.in`)
 
 🤗 **[HuggingFace Live Demo](https://huggingface.co/spaces/AyusmanSamasi/IITM-Segmentation-Model)** | 📄 **[Project Report](REPORT.md)**
 
